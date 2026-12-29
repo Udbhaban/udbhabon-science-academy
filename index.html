@@ -217,6 +217,56 @@ footer p{font-size:13px;margin-top:7px;color:#aebfce}
   .admission{padding:28px}
   .visual{min-height:260px}
 }
+
+.mobile-menu{
+  display:none;
+  position:relative;
+}
+
+.mobile-menu summary{
+  list-style:none;
+  cursor:pointer;
+  font-size:27px;
+  color:#102b46;
+  background:#eaf5fb;
+  border-radius:10px;
+  padding:5px 13px;
+}
+
+.mobile-menu summary::-webkit-details-marker{
+  display:none;
+}
+
+.mobile-links{
+  position:absolute;
+  top:55px;
+  right:0;
+  width:210px;
+  background:white;
+  padding:12px;
+  border-radius:14px;
+  box-shadow:0 10px 30px #102b4630;
+  z-index:100;
+}
+
+.mobile-links a{
+  display:block;
+  padding:11px 13px;
+  color:#102b46;
+  font-weight:600;
+  border-bottom:1px solid #edf1f4;
+}
+
+.mobile-links a:hover{
+  background:#eaf5fb;
+  color:#1769aa;
+}
+
+@media(max-width:800px){
+  .mobile-menu{
+    display:block;
+  }
+}
 </style>
 </head>
 
@@ -229,6 +279,7 @@ footer p{font-size:13px;margin-top:7px;color:#aebfce}
   </div>
 </div>
 
+
 <header>
   <div class="container nav">
     <a href="#home" class="brand">
@@ -238,6 +289,7 @@ footer p{font-size:13px;margin-top:7px;color:#aebfce}
         <small>UDVABAN SCIENCE ACADEMY</small>
       </div>
     </a>
+
     <nav class="links">
       <a href="#home">হোম</a>
       <a href="#courses">আমাদের বিষয়</a>
@@ -246,8 +298,22 @@ footer p{font-size:13px;margin-top:7px;color:#aebfce}
       <a href="#contact">যোগাযোগ</a>
       <a class="btn" href="#admission">ভর্তি চলছে</a>
     </nav>
+
+    <details class="mobile-menu">
+      <summary aria-label="মেনু খুলুন">☰</summary>
+      <nav class="mobile-links">
+        <a href="#home">হোম</a>
+        <a href="#courses">আমাদের বিষয়</a>
+        <a href="#batches">ব্যাচ</a>
+        <a href="#teachers">শিক্ষক</a>
+        <a href="#admission">ভর্তি চলছে</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+    </details>
+
   </div>
 </header>
+
 
 <main>
 <section class="hero" id="home">
