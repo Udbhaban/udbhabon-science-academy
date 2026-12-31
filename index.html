@@ -380,6 +380,48 @@ footer p{font-size:13px;margin-top:7px;color:#aebfce}
   .admission{padding:28px}
   .visual{min-height:260px}
 }
+
+/* Gallery Section */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 18px;
+  background: #f2f8fb;
+  border: 1px solid #e3edf2;
+  box-shadow: 0 8px 25px #102b4610;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  display: block;
+  padding: 12px;
+  transition: transform .3s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-caption {
+  text-align: center;
+  padding: 12px;
+  color: #102b46;
+  font-weight: 700;
+}
+
+@media(max-width:520px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 </head>
 
@@ -409,6 +451,7 @@ footer p{font-size:13px;margin-top:7px;color:#aebfce}
       <a href="#home">হোম</a>
       <a href="#courses">আমাদের বিষয়</a>
       <a href="#batches">ব্যাচ</a>
+      <a href="#gallery">গ্যালারি</a>
       <a href="#notes">নোটস ও PDF</a>
       <a href="#teachers">শিক্ষক</a>
       <a href="#contact">যোগাযোগ</a>
@@ -546,6 +589,26 @@ footer p{font-size:13px;margin-top:7px;color:#aebfce}
       <div class="feature">
         <b>🌟 বিশেষ ছাড়</b>
         <p>অসচ্ছল ও মেধাবী শিক্ষার্থীদের জন্য বিশেষ ছাড়ের ব্যবস্থা।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <h2>আমাদের গ্যালারি</h2>
+      <p>উদ্ভাবন সাইন্স একাডেমির কিছু স্মৃতি ও পরিচিতি</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img
+          src="1790347137680.jpg"
+          alt="উদ্ভাবন সাইন্স একাডেমির লোগো">
+        <div class="gallery-caption">
+          উদ্ভাবন সাইন্স একাডেমি
+        </div>
       </div>
     </div>
   </div>
