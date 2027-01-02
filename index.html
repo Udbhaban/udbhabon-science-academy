@@ -1,865 +1,1312 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="উদ্ভাবন সাইন্স একাডেমি, নবাবগঞ্জ। একাদশ ও দ্বাদশ শ্রেণির বিজ্ঞান বিভাগের পদার্থবিজ্ঞান, রসায়ন, উচ্চতর গণিত ও জীববিজ্ঞান।">
-<meta property="og:title" content="উদ্ভাবন সাইন্স একাডেমি | Udbhaban Science Academy">
-<meta property="og:description" content="নবাবগঞ্জ, ঢাকায় একাদশ ও দ্বাদশ শ্রেণির বিজ্ঞান বিভাগের বিষয়ভিত্তিক যত্নশীল পাঠদান ও নিয়মিত পরীক্ষার মাধ্যমে সেরা প্রস্তুতি।">
-<meta property="og:type" content="website">
-<title>উদ্ভাবন সাইন্স একাডেমি | Udbhaban Science Academy</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="উদ্ভাবন সাইন্স একাডেমি, নবাবগঞ্জ, ঢাকা। একাদশ ও দ্বাদশ শ্রেণির বিজ্ঞান বিভাগের পদার্থবিজ্ঞান, রসায়ন, উচ্চতর গণিত ও জীববিজ্ঞানের বিষয়ভিত্তিক যত্নশীল পাঠদান।">
+  <meta property="og:title" content="উদ্ভাবন সাইন্স একাডেমি | Udbhaban Science Academy">
+  <meta property="og:description" content="তোমার স্বপ্নের উড়ান, আমাদের হাত ধরে। নবাবগঞ্জ, ঢাকায় HSC বিজ্ঞান বিভাগের সেরা প্রস্তুতি।">
+  <meta property="og:type" content="website">
+  <title>উদ্ভাবন সাইন্স একাডেমি | Udbhaban Science Academy</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 
-<style>
-:root {
-  --navy:#102b46;
-  --blue:#1769aa;
-  --cyan:#26b6bd;
-  --gold:#f2b544;
-  --ink:#183247;
-  --muted:#647789;
-  --pale:#f2f8fb;
-  --white:#fff;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Hind Siliguri',sans-serif;
-  color:var(--ink);
-  background:#fff;
-  line-height:1.7;
-}
-a{text-decoration:none;color:inherit}
-section[id]{scroll-margin-top:84px}
-.container{width:min(1120px,calc(100% - 36px));margin:auto}
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#071526',
+              900: '#0B1F3A',
+              800: '#123158',
+              700: '#1A4478'
+            },
+            science: {
+              600: '#1565C0',
+              500: '#1E78DB',
+              100: '#E8F2FC',
+              50: '#F4F9FE'
+            },
+            teal: {
+              600: '#0D9488',
+              500: '#14B8A6',
+              100: '#CCFBF1'
+            },
+            gold: {
+              500: '#F59E0B',
+              400: '#FBBF24',
+              100: '#FEF3C7'
+            }
+          },
+          fontFamily: {
+            bengali: ['"Hind Siliguri"', '"Inter"', 'sans-serif'],
+            display: ['"Manrope"', '"Hind Siliguri"', 'sans-serif'],
+            sans: ['"Inter"', '"Hind Siliguri"', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(11, 31, 58, 0.08)',
+            card: '0 18px 40px -18px rgba(11, 31, 58, 0.14)',
+            glow: '0 20px 50px -15px rgba(21, 101, 192, 0.28)'
+          }
+        }
+      }
+    };
+  </script>
 
-.topbar{
-  background:var(--navy);
-  color:#dceaf4;
-  padding:8px 0;
-  font-size:13px;
-}
-.topbar .container{
-  display:flex;justify-content:space-between;
-  gap:10px;flex-wrap:wrap;
-}
-.topbar a{
-  color:#dceaf4;
-  transition:color .2s;
-}
-.topbar a:hover{
-  color:var(--gold);
-  text-decoration:underline;
-}
-
-header{
-  position:sticky;top:0;z-index:20;
-  background:#ffffffed;
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid #e5edf2;
-}
-.nav{
-  min-height:76px;display:flex;
-  justify-content:space-between;align-items:center;
-  gap:18px;
-}
-.brand{display:flex;align-items:center;gap:11px}
-.logo{
-  width:51px;height:51px;border-radius:15px;
-  display:grid;place-items:center;
-  background:linear-gradient(135deg,var(--blue),var(--cyan));
-  color:white;font-size:25px;font-weight:800;
-  flex-shrink:0;
-}
-.brand strong{display:block;color:var(--navy);font-size:19px;line-height:1.3}
-.brand small{color:var(--blue);font:700 10px Manrope,sans-serif;letter-spacing:1px}
-.links{display:flex;align-items:center;gap:23px;font-size:14px;font-weight:600}
-.links a:hover{color:var(--blue)}
-
-.btn{
-  display:inline-block;padding:11px 20px;
-  background:var(--blue);color:white;
-  border-radius:10px;font-weight:700;
-  transition:.2s;border:0;cursor:pointer;
-}
-.btn:hover{background:var(--navy);transform:translateY(-2px)}
-.btn.gold{background:var(--gold);color:var(--navy)}
-.btn.gold:hover{background:#e5a530;color:var(--navy)}
-
-.hero{
-  overflow:hidden;
-  background:
-  radial-gradient(circle at 85% 20%,#d5f4f1 0,transparent 27%),
-  linear-gradient(120deg,#f2f8fc,#fff 65%);
-  padding:82px 0 76px;
-}
-.hero-grid{
-  display:grid;grid-template-columns:1.1fr .9fr;
-  align-items:center;gap:45px;
-}
-.eyebrow{
-  display:inline-block;padding:7px 14px;
-  background:#e1f4f4;color:#087e83;
-  border-radius:30px;font-weight:700;font-size:13px;
-}
-h1{font-size:clamp(36px,5vw,59px);line-height:1.2;color:var(--navy);margin:19px 0}
-h1 span{color:var(--blue)}
-.hero p{font-size:18px;color:var(--muted);max-width:580px;margin-bottom:25px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-
-.visual{
-  min-height:350px;border-radius:28px;
-  background:linear-gradient(145deg,#123653,#1769aa 58%,#25b7b8);
-  position:relative;padding:30px;
-  display:flex;align-items:center;justify-content:center;
-  box-shadow:0 24px 55px #12365325;
-}
-.orbit{
-  width:235px;height:235px;
-  border:1px solid #ffffff65;border-radius:50%;
-  display:grid;place-items:center;position:relative;
-}
-.orbit:before,.orbit:after{
-  content:"";position:absolute;border:1px solid #ffffff40;
-  border-radius:50%;inset:20px;
-}
-.orbit:after{inset:43px}
-.atom{font-size:105px;color:white;text-shadow:0 5px 25px #0003}
-.float-card{
-  position:absolute;background:white;border-radius:15px;
-  padding:12px 17px;box-shadow:0 10px 30px #0002;
-  font-weight:700;color:var(--navy);
-}
-.float-card.one{top:28px;left:20px}
-.float-card.two{bottom:25px;right:18px}
-
-.stats{background:var(--navy);color:white;padding:25px 0}
-.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:center}
-.stat strong{display:block;font:800 27px Manrope,sans-serif;color:var(--gold)}
-.stat span{font-size:14px;color:#d6e4ef}
-
-section{padding:75px 0}
-.section-head{text-align:center;margin-bottom:38px}
-.section-head h2{font-size:34px;color:var(--navy);line-height:1.3}
-.section-head p{color:var(--muted);margin-top:8px}
-
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-.course{
-  padding:25px 20px;border:1px solid #e3edf2;
-  border-radius:18px;background:white;
-  transition:.25s;
-}
-.course:hover{transform:translateY(-6px);box-shadow:0 15px 35px #102b4612}
-.course .symbol{
-  width:52px;height:52px;border-radius:15px;
-  display:grid;place-items:center;font-size:25px;
-  background:#eaf5fb;margin-bottom:16px;
-}
-.course h3{color:var(--navy);font-size:19px}
-.course p{color:var(--muted);font-size:14px;margin-top:5px}
-
-.batch-area{background:var(--pale)}
-.batch-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.batch{
-  padding:30px;border-radius:20px;color:white;
-  background:linear-gradient(135deg,#123653,#1769aa);
-  position:relative;overflow:hidden;
-}
-.batch:nth-child(2){background:linear-gradient(135deg,#087e83,#26b6bd)}
-.batch small{font-weight:700;letter-spacing:1px}
-.batch h3{font-size:29px;margin:10px 0}
-.batch p{color:#e4f4f5}
-.batch .tag{
-  display:inline-block;margin-top:17px;
-  background:#ffffff25;padding:6px 13px;border-radius:30px;
-}
-
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feature{
-  background:#f7fafc;border-radius:16px;
-  padding:23px;border:1px solid #e8eff4;
-}
-.feature b{font-size:18px;color:var(--navy)}
-.feature p{color:var(--muted);font-size:14px;margin-top:6px}
-
-.notice{
-  background:#fff9e9;border:1px solid #f5e2ad;
-  border-radius:18px;padding:25px;
-}
-.notice h3{color:#916315;font-size:22px;margin-bottom:10px}
-.notice p{color:#725b2e}
-
-.teacher-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.teacher{
-  background:white;
-  border:1px solid #e5edf2;border-radius:17px;
-  padding:25px;display:flex;align-items:center;gap:18px;
-  transition:.2s;
-}
-.teacher:hover{box-shadow:0 12px 30px #102b4610}
-.teacher-avatar{
-  width:68px;height:68px;flex-shrink:0;
-  background:linear-gradient(135deg,#e4f3fb,#d4f1f4);
-  border:2px solid #d5e8f2;
-  border-radius:50%;
-  display:grid;place-items:center;
-  font-size:28px;
-  overflow:hidden;
-  position:relative;
-}
-.teacher-avatar img{
-  position:absolute;inset:0;
-  width:100%;height:100%;
-  object-fit:cover;
-}
-.teacher h3{color:var(--navy);font-size:20px}
-.teacher .subject{color:var(--blue);font-size:14px;font-weight:600}
-.teacher .bio{color:var(--muted);font-size:13px;margin-top:2px}
-
-.notes-tabs{
-  display:flex;justify-content:center;flex-wrap:wrap;
-  gap:10px;margin-bottom:28px;
-}
-.tab-btn{
-  padding:8px 18px;border-radius:30px;
-  border:1px solid #d5e4ee;background:white;
-  color:var(--navy);font:600 14px 'Hind Siliguri',sans-serif;
-  cursor:pointer;transition:.2s;
-}
-.tab-btn:hover{border-color:var(--blue);color:var(--blue)}
-.tab-btn.active{
-  background:var(--blue);color:white;border-color:var(--blue);
-  box-shadow:0 6px 16px #1769aa28;
-}
-.notes-grid{
-  display:grid;grid-template-columns:repeat(2,1fr);gap:18px;
-}
-.note-card{
-  background:white;border:1px solid #e3edf2;
-  border-radius:18px;padding:22px;
-  display:flex;flex-direction:column;justify-content:space-between;gap:16px;
-  transition:.2s;
-}
-.note-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #102b4610}
-.note-meta{
-  display:flex;align-items:center;justify-content:space-between;
-  gap:8px;flex-wrap:wrap;margin-bottom:8px;
-}
-.note-badge{
-  display:inline-block;padding:4px 11px;border-radius:20px;
-  background:#eaf5fb;color:var(--blue);font-size:12px;font-weight:700;
-}
-.note-batch{
-  font:700 12px Manrope,'Hind Siliguri',sans-serif;
-  color:var(--muted);
-}
-.note-card h3{color:var(--navy);font-size:18px;line-height:1.4}
-.note-card p{color:var(--muted);font-size:14px;margin-top:4px}
-.note-actions{
-  display:flex;gap:10px;flex-wrap:wrap;align-items:center;
-}
-.note-btn{
-  display:inline-flex;align-items:center;gap:6px;
-  padding:8px 15px;border-radius:9px;
-  font-size:13px;font-weight:700;transition:.2s;
-}
-.note-btn.download{background:var(--blue);color:white}
-.note-btn.download:hover{background:var(--navy)}
-.note-btn.view{background:#eaf5fb;color:var(--navy)}
-.note-btn.view:hover{background:#d7ecf7}
-.note-btn.soon{
-  background:#f1f5f8;color:var(--muted);
-  cursor:default;pointer-events:none;
-}
-.drive-folders{
-  margin-top:26px;padding:20px 24px;
-  background:var(--pale);border:1px solid #dfebf2;
-  border-radius:16px;display:flex;align-items:center;
-  justify-content:space-between;gap:16px;flex-wrap:wrap;
-}
-.drive-folders strong{color:var(--navy);font-size:16px;display:block}
-.drive-folders span{color:var(--muted);font-size:13px}
-.folder-links{display:flex;gap:8px;flex-wrap:wrap}
-.folder-chip{
-  padding:7px 14px;border-radius:9px;
-  background:white;border:1px solid #d5e4ee;
-  color:var(--navy);font-size:13px;font-weight:700;
-  transition:.2s;
-}
-.folder-chip:hover{background:var(--navy);color:white;border-color:var(--navy)}
-.folder-chip.disabled{opacity:.65;pointer-events:none}
-
-.admission{
-  background:linear-gradient(120deg,#102b46,#1769aa);
-  color:white;border-radius:25px;padding:45px;
-  display:flex;justify-content:space-between;
-  align-items:center;gap:25px;
-}
-.admission h2{font-size:30px}
-.admission p{color:#dceaf4;margin-top:8px}
-
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.contact-card{
-  background:var(--pale);padding:27px;border-radius:18px;
-}
-.contact-card h3{color:var(--navy);margin-bottom:12px}
-.contact-card p{margin:8px 0;color:var(--muted)}
-.phone-link{
-  display:inline-flex;align-items:center;gap:6px;
-  color:var(--navy);font-weight:700;
-  font-family:'Manrope','Hind Siliguri',sans-serif;
-  transition:color .2s;
-}
-.phone-link:hover{color:var(--blue);text-decoration:underline}
-.contact-card .btn{margin-top:12px}
-
-footer{background:#0b2035;color:#d9e5ef;padding:35px 0;text-align:center}
-footer strong{font-size:20px;color:white}
-footer p{font-size:13px;margin-top:7px;color:#aebfce}
-
-.mobile-menu{
-  display:none;
-  position:relative;
-}
-.mobile-menu summary{
-  list-style:none;
-  cursor:pointer;
-  font-size:27px;
-  color:#102b46;
-  background:#eaf5fb;
-  border-radius:10px;
-  padding:5px 13px;
-}
-.mobile-menu summary::-webkit-details-marker{display:none}
-.mobile-links{
-  position:absolute;
-  top:55px;
-  right:0;
-  width:210px;
-  background:white;
-  padding:12px;
-  border-radius:14px;
-  box-shadow:0 10px 30px #102b4630;
-  z-index:100;
-}
-.mobile-links a{
-  display:block;
-  padding:11px 13px;
-  color:#102b46;
-  font-weight:600;
-  border-bottom:1px solid #edf1f4;
-  border-radius:8px;
-}
-.mobile-links a:last-child{border-bottom:0}
-.mobile-links a:hover{
-  background:#eaf5fb;
-  color:#1769aa;
-}
-
-@media(max-width:800px){
-  .links{display:none}
-  .mobile-menu{display:block}
-  .hero-grid{grid-template-columns:1fr}
-  .visual{min-height:290px}
-  .grid{grid-template-columns:1fr 1fr}
-  .features{grid-template-columns:1fr 1fr}
-  .admission{flex-direction:column;align-items:flex-start}
-}
-@media(max-width:520px){
-  .topbar .container{justify-content:center;text-align:center}
-  .brand strong{font-size:16px}
-  .hero{padding:55px 0}
-  section{padding:55px 0}
-  .grid,.batch-grid,.features,.teacher-grid,.contact-grid,.notes-grid{grid-template-columns:1fr}
-  .stats-grid{grid-template-columns:1fr}
-  .stat{padding:8px}
-  .section-head h2{font-size:28px}
-  .admission{padding:28px}
-  .visual{min-height:260px}
-}
-
-/* Gallery Section */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.gallery-item {
-  overflow: hidden;
-  border-radius: 18px;
-  background: #f2f8fb;
-  border: 1px solid #e3edf2;
-  box-shadow: 0 8px 25px #102b4610;
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 260px;
-  object-fit: contain;
-  display: block;
-  padding: 12px;
-  transition: transform .3s;
-}
-
-.gallery-item:hover img {
-  transform: scale(1.04);
-}
-
-.gallery-caption {
-  text-align: center;
-  padding: 12px;
-  color: #102b46;
-  font-weight: 700;
-}
-
-@media(max-width:520px) {
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-</style>
+  <style>
+    body {
+      font-family: 'Hind Siliguri', 'Inter', sans-serif;
+      color: #162B44;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    section[id] {
+      scroll-margin-top: 88px;
+    }
+    .hero-mesh {
+      background:
+        radial-gradient(circle at 88% 12%, rgba(20, 184, 166, 0.14), transparent 34%),
+        radial-gradient(circle at 10% 85%, rgba(21, 101, 192, 0.10), transparent 38%),
+        linear-gradient(180deg, #F5FAFF 0%, #FFFFFF 100%);
+    }
+    .nav-link.active {
+      color: #1565C0;
+      background-color: #E8F2FC;
+    }
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.25s ease;
+    }
+    .faq-item.open .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
 </head>
+<body class="antialiased selection:bg-science-100 selection:text-navy-900">
 
-<body>
-
-<div class="topbar">
-  <div class="container">
-    <span>📍 নবাবগঞ্জ, ঢাকা</span>
-    <span>
-      📞 <a href="tel:+8801881301199">01881-301199</a> |
-      <a href="tel:+8801880225739">01880-225739</a>
-    </span>
-  </div>
-</div>
-
-<header>
-  <div class="container nav">
-    <a href="#home" class="brand">
-      <div class="logo">উ</div>
-      <div>
-        <strong>উদ্ভাবন সাইন্স একাডেমি</strong>
-        <small>UDBHABAN SCIENCE ACADEMY</small>
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 text-slate-300">
+        <i data-lucide="map-pin" class="w-4 h-4 text-gold-400 shrink-0"></i>
+        <span>বিল্লাল সুপার মার্কেট, ডি-এন কলেজ রোড, নবাবগঞ্জ, ঢাকা-১৩২০</span>
       </div>
-    </a>
-
-    <nav class="links">
-      <a href="#home">হোম</a>
-      <a href="#courses">আমাদের বিষয়</a>
-      <a href="#batches">ব্যাচ</a>
-      <a href="#gallery">গ্যালারি</a>
-      <a href="#notes">নোটস ও PDF</a>
-      <a href="#teachers">শিক্ষক</a>
-      <a href="#contact">যোগাযোগ</a>
-      <a class="btn" href="#admission">ভর্তি চলছে</a>
-    </nav>
-
-    <details class="mobile-menu" id="mobileMenu">
-      <summary aria-label="মেনু খুলুন">☰</summary>
-      <nav class="mobile-links">
-        <a href="#home">হোম</a>
-        <a href="#courses">আমাদের বিষয়</a>
-        <a href="#batches">ব্যাচ</a>
-        <a href="#notes">নোটস ও PDF</a>
-        <a href="#teachers">শিক্ষক</a>
-        <a href="#admission">ভর্তি চলছে</a>
-        <a href="#contact">যোগাযোগ</a>
-      </nav>
-    </details>
-  </div>
-</header>
-
-<main>
-<section class="hero" id="home">
-  <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">✦ বিজ্ঞান শিক্ষায় নতুন সম্ভাবনা</span>
-      <h1>স্বপ্ন দেখো বড়,<br><span>প্রস্তুতি হোক সেরা!</span></h1>
-      <p>
-        একাদশ ও দ্বাদশ শ্রেণির বিজ্ঞান বিভাগের শিক্ষার্থীদের
-        জন্য বিষয়ভিত্তিক যত্নশীল পাঠদান ও নিয়মিত পরীক্ষার
-        মাধ্যমে সাফল্যের পথে এগিয়ে চলা।
-      </p>
-      <div class="actions">
-        <a href="#admission" class="btn">ভর্তির তথ্য জানুন →</a>
-        <a href="#courses" class="btn gold">আমাদের বিষয়সমূহ</a>
-      </div>
-    </div>
-    <div class="visual">
-      <div class="float-card one">🎓 HSC প্রস্তুতি</div>
-      <div class="orbit"><div class="atom">⚛</div></div>
-      <div class="float-card two">🔬 Science Education</div>
-    </div>
-  </div>
-</section>
-
-<div class="stats">
-  <div class="container stats-grid">
-    <div class="stat"><strong>৪টি</strong><span>বিজ্ঞান বিভাগের বিষয়</span></div>
-    <div class="stat"><strong>২টি</strong><span>HSC ব্যাচ</span></div>
-    <div class="stat"><strong>১০০%</strong><span>শেখার প্রতি অঙ্গীকার</span></div>
-  </div>
-</div>
-
-<section id="courses">
-  <div class="container">
-    <div class="section-head">
-      <h2>আমাদের পাঠদান কার্যক্রম</h2>
-      <p>বিজ্ঞান বিভাগের প্রতিটি বিষয়ে আলাদা ক্লাস</p>
-    </div>
-    <div class="grid">
-      <div class="course">
-        <div class="symbol">⚛</div>
-        <h3>পদার্থবিজ্ঞান</h3>
-        <p>তত্ত্ব, গাণিতিক সমস্যা ও ব্যবহারিক ধারণা।</p>
-      </div>
-      <div class="course">
-        <div class="symbol">🧪</div>
-        <h3>রসায়ন</h3>
-        <p>মৌলিক ধারণা, বিক্রিয়া ও গাণিতিক সমস্যা।</p>
-      </div>
-      <div class="course">
-        <div class="symbol">📐</div>
-        <h3>উচ্চতর গণিত</h3>
-        <p>সূত্র, প্রয়োগ ও ধাপে ধাপে সমস্যার সমাধান।</p>
-      </div>
-      <div class="course">
-        <div class="symbol">🧬</div>
-        <h3>জীববিজ্ঞান</h3>
-        <p>চিত্র, ব্যাখ্যা ও গুরুত্বপূর্ণ বিষয়ভিত্তিক আলোচনা।</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="batch-area" id="batches">
-  <div class="container">
-    <div class="section-head">
-      <h2>আমাদের HSC ব্যাচ</h2>
-      <p>তোমার লক্ষ্য অনুযায়ী প্রস্তুতি শুরু হোক আজই</p>
-    </div>
-    <div class="batch-grid">
-      <div class="batch">
-        <small>HSC SECOND YEAR</small>
-        <h3>HSC-2027</h3>
-        <p>দ্বাদশ শ্রেণির শিক্ষার্থীদের জন্য বিশেষ প্রস্তুতি কার্যক্রম।</p>
-        <span class="tag">দ্বিতীয় বর্ষ</span>
-      </div>
-      <div class="batch">
-        <small>HSC FIRST YEAR</small>
-        <h3>HSC-2028</h3>
-        <p>একাদশ শ্রেণি থেকেই গড়ে উঠুক শক্তিশালী একাডেমিক ভিত্তি।</p>
-        <span class="tag">প্রথম বর্ষ</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-head">
-      <h2>কেন উদ্ভাবন সাইন্স একাডেমি?</h2>
-      <p>শেখার প্রতিটি ধাপে মানসম্মত সহযোগিতা</p>
-    </div>
-    <div class="features">
-      <div class="feature">
-        <b>📚 বিষয়ভিত্তিক আলাদা ক্লাস</b>
-        <p>প্রতিটি বিষয়ের জন্য পৃথক পাঠদান ব্যবস্থা।</p>
-      </div>
-      <div class="feature">
-        <b>📝 নিয়মিত পরীক্ষা</b>
-        <p>সাপ্তাহিক ও মাসিক পরীক্ষার মাধ্যমে প্রস্তুতি যাচাই।</p>
-      </div>
-      <div class="feature">
-        <b>🎯 বেসিক থেকে প্রস্তুতি</b>
-        <p>মৌলিক ধারণা পরিষ্কার করে পাঠদান।</p>
-      </div>
-      <div class="feature">
-        <b>📖 টেস্ট পেপার সমাধান</b>
-        <p>বেসিক ক্লাসের পর টেস্ট পেপার সমাধানের বিশেষ ক্লাস।</p>
-      </div>
-      <div class="feature">
-        <b>👨‍🏫 অভিজ্ঞ শিক্ষক</b>
-        <p>দক্ষ শিক্ষকের তত্ত্বাবধানে পাঠদান।</p>
-      </div>
-      <div class="feature">
-        <b>🌟 বিশেষ ছাড়</b>
-        <p>অসচ্ছল ও মেধাবী শিক্ষার্থীদের জন্য বিশেষ ছাড়ের ব্যবস্থা।</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="gallery">
-  <div class="container">
-    <div class="section-head">
-      <h2>আমাদের গ্যালারি</h2>
-      <p>উদ্ভাবন সাইন্স একাডেমির কিছু স্মৃতি ও পরিচিতি</p>
-    </div>
-
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img
-          src="1790347137680.jpg"
-          alt="উদ্ভাবন সাইন্স একাডেমির লোগো">
-        <div class="gallery-caption">
-          উদ্ভাবন সাইন্স একাডেমি
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="batch-area" id="teachers">
-  <div class="container">
-    <div class="section-head">
-      <h2>আমাদের শিক্ষকবৃন্দ</h2>
-      <p>শিক্ষার্থীদের পাশে অভিজ্ঞ ও দক্ষ শিক্ষক</p>
-    </div>
-    <div class="teacher-grid">
-      <div class="teacher">
-        <div class="teacher-avatar">
-          <span>👨‍🏫</span>
-          <img src="images/akash.jpg" alt="আকাশ মণ্ডল" onerror="this.remove()">
-        </div>
-        <div>
-          <h3>আকাশ মণ্ডল</h3>
-          <p class="subject">পদার্থবিজ্ঞান ও রসায়ন</p>
-          <p class="bio">Department of Physics, Dhaka College</p>
-        </div>
-      </div>
-      <div class="teacher">
-        <div class="teacher-avatar">
-          <span>👨‍🏫</span>
-          <img src="images/abdur-rahman.jpg" alt="আব্দুর রহমান" onerror="this.remove()">
-        </div>
-        <div>
-          <h3>আব্দুর রহমান</h3>
-          <p class="subject">উচ্চতর গণিত ও জীববিজ্ঞান</p>
-          <p class="bio">Department of Math, Tejgaon College</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="notes">
-  <div class="container">
-    <div class="section-head">
-      <h2>নোটস ও পিডিএফ (Study Materials)</h2>
-      <p>অধ্যায়ভিত্তিক হ্যান্ডনোট, সাজেশন ও প্র্যাকটিস শিট — Google Drive থেকে সরাসরি দেখো বা ডাউনলোড করো</p>
-    </div>
-
-    <div class="notes-tabs" role="tablist" aria-label="বিষয় নির্বাচন করুন">
-      <button class="tab-btn active" data-filter="all" type="button">সব বিষয়</button>
-      <button class="tab-btn" data-filter="physics" type="button">পদার্থবিজ্ঞান</button>
-      <button class="tab-btn" data-filter="chemistry" type="button">রসায়ন</button>
-      <button class="tab-btn" data-filter="math" type="button">উচ্চতর গণিত</button>
-      <button class="tab-btn" data-filter="biology" type="button">জীববিজ্ঞান</button>
-    </div>
-
-    <div class="notes-grid" id="notesGrid"></div>
-
-    <div class="drive-folders">
-      <div>
-        <strong>📂 Google Drive ফোল্ডার</strong>
-        <span>বিষয়ভিত্তিক সব নোট ও শিট একসাথে পেতে ফোল্ডার ওপেন করো</span>
-      </div>
-      <div class="folder-links" id="folderLinks"></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="notice">
-      <h3>📢 ভর্তি সংক্রান্ত নোটিশ</h3>
-      <p>
-        ২০২৭ সালের নতুন শিক্ষাবর্ষে একাদশ ও দ্বাদশ শ্রেণির
-        বিজ্ঞান বিভাগের নতুন ব্যাচে ভর্তি চলছে।
-        বিস্তারিত জানতে সরাসরি যোগাযোগ করো।
-        <strong>আসন সংখ্যা সীমিত।</strong>
-      </p>
-    </div>
-  </div>
-</section>
-
-<section id="admission">
-  <div class="container">
-    <div class="admission">
-      <div>
-        <h2>তোমার স্বপ্নের উড়ান,<br>আমাদের হাত ধরে।</h2>
-        <p>নতুন ব্যাচে ভর্তি হতে আজই যোগাযোগ করো।</p>
-      </div>
-      <a class="btn gold" href="https://wa.me/8801881301199" target="_blank" rel="noopener">
-        WhatsApp-এ যোগাযোগ →
-      </a>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="container">
-    <div class="section-head">
-      <h2>যোগাযোগ ও ঠিকানা</h2>
-        <p>যেকোনো তথ্যের জন্য আমাদের সঙ্গে যোগাযোগ করো</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-card">
-        <h3>📍 আমাদের ঠিকানা</h3>
-        <p>বিল্লাল সুপার মার্কেট, ডি-এন কলেজ রোড</p>
-        <p>কলেজ মাঠের বিপরীতে, নবাবগঞ্জ</p>
-        <p>ঢাকা-১৩২০, বাংলাদেশ</p>
-      </div>
-      <div class="contact-card">
-        <h3>📞 ফোন নম্বর</h3>
-        <p><a class="phone-link" href="tel:+8801881301199">01881-301199</a></p>
-        <p><a class="phone-link" href="tel:+8801880225739">01880-225739</a></p>
-        <a class="btn" href="https://wa.me/8801881301199" target="_blank" rel="noopener">
-          WhatsApp মেসেজ পাঠাও
+      <div class="flex items-center flex-wrap gap-x-4 gap-y-1">
+        <a href="tel:+8801881301199" class="inline-flex items-center gap-1.5 font-display font-semibold hover:text-gold-400 transition-colors">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-400"></i>
+          01881-301199
+        </a>
+        <span class="text-slate-600 hidden sm:inline">|</span>
+        <a href="tel:+8801880225739" class="inline-flex items-center gap-1.5 font-display font-semibold hover:text-gold-400 transition-colors">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-teal-400"></i>
+          01880-225739
         </a>
       </div>
     </div>
   </div>
-</section>
-</main>
 
-<footer>
-  <div class="container">
-    <strong>উদ্ভাবন সাইন্স একাডেমি</strong>
-    <p>তোমার স্বপ্নের উড়ান, আমাদের হাত ধরে।</p>
-    <p>© <span id="year">2026</span> Udbhaban Science Academy. All Rights Reserved.</p>
-  </div>
-</footer>
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-3 group shrink-0">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-navy-900 via-science-600 to-teal-500 text-white grid place-items-center font-bengali font-bold text-2xl shadow-md group-hover:scale-105 transition-transform">
+          উ
+        </div>
+        <div>
+          <span class="block text-lg sm:text-xl font-bold text-navy-900 leading-tight">উদ্ভাবন সাইন্স একাডেমি</span>
+          <span class="block text-[10px] font-display font-bold tracking-[0.14em] text-science-600 uppercase">Udbhaban Science Academy</span>
+        </div>
+      </a>
 
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold text-slate-700" aria-label="প্রধান নেভিগেশন">
+        <a href="#home" class="nav-link active px-3.5 py-2 rounded-lg hover:text-science-600 hover:bg-slate-50 transition-colors">হোম</a>
+        <a href="#courses" class="nav-link px-3.5 py-2 rounded-lg hover:text-science-600 hover:bg-slate-50 transition-colors">বিষয়সমূহ</a>
+        <a href="#batches" class="nav-link px-3.5 py-2 rounded-lg hover:text-science-600 hover:bg-slate-50 transition-colors">ব্যাচ</a>
+        <a href="#system" class="nav-link px-3.5 py-2 rounded-lg hover:text-science-600 hover:bg-slate-50 transition-colors">পাঠদান পদ্ধতি</a>
+        <a href="#notes" class="nav-link px-3.5 py-2 rounded-lg hover:text-science-600 hover:bg-slate-50 transition-colors">নোটস ও PDF</a>
+        <a href="#teachers" class="nav-link px-3.5 py-2 rounded-lg hover:text-science-600 hover:bg-slate-50 transition-colors">শিক্ষকবৃন্দ</a>
+        <a href="#contact" class="nav-link px-3.5 py-2 rounded-lg hover:text-science-600 hover:bg-slate-50 transition-colors">যোগাযোগ</a>
+      </nav>
 
-  const mobileMenu = document.getElementById('mobileMenu');
-  if (mobileMenu) {
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => mobileMenu.removeAttribute('open'));
-    });
-    document.addEventListener('click', (e) => {
-      if (!mobileMenu.contains(e.target)) mobileMenu.removeAttribute('open');
-    });
-  }
+      <div class="flex items-center gap-2.5">
+        <a href="#admission" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-science-600 hover:bg-navy-900 text-white text-sm font-bold shadow-sm transition-all">
+          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+          ভর্তি আবেদন
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="মেনু খুলুন" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-science-50 text-navy-900 border border-slate-200 hover:bg-science-100 transition-colors">
+          <i data-lucide="menu" id="menuOpenIcon" class="w-5 h-5"></i>
+          <i data-lucide="x" id="menuCloseIcon" class="w-5 h-5 hidden"></i>
+        </button>
+      </div>
+    </div>
 
-  // ==========================================================
-  // Google Drive Notes & PDF কনফিগারেশন
-  // কীভাবে লিংক বসাবে:
-  // ১. Google Drive-এ PDF আপলোড করে Share -> "Anyone with the link (Viewer)" করো।
-  // ২. লিংকটা দেখতে এরকম হবে: https://drive.google.com/file/d/FILE_ID_HERE/view
-  // ৩. শুধু FILE_ID_HERE অংশটুকু নিচে driveId: "" এর ভেতরে বসিয়ে দাও।
-  // ==========================================================
-  const NOTES_DATA = [
-    {
-      title: "পরিমাণগত রসায়ন — সম্পূর্ণ বেসিক নোটস (ফ্রি ডেমো)",
-      desc: "রসায়ন ২য় পত্র • অধ্যায় ৩ • ১৩ পৃষ্ঠা (বোর্ড এনালাইসিস, থিউরী, সূত্র, চিত্র ও গাণিতিক সমাধান)",
-      subject: "chemistry",
-      subjectLabel: "🧪 রসায়ন ২য় পত্র • ফ্রি ডেমো",
-      batch: "HSC-2027 / 2028",
-      driveId: "1upi_Z0OXXd4c-cXkmYVtju0It30QVhXr"
-    },
-    {
-      title: "ভেক্টর — সম্পূর্ণ অধ্যায় নোট ও গাণিতিক সমস্যা",
-      desc: "পদার্থবিজ্ঞান ১ম পত্র • অধ্যায় ২",
-      subject: "physics",
-      subjectLabel: "⚛ পদার্থবিজ্ঞান",
-      batch: "HSC-2027 / 2028",
-      driveId: "" // উদাহরণ: "1AbCdEfGhIjKlMnOpQrStUvWxYz"
-    },
-    {
-      title: "ম্যাট্রিক্স ও নির্ণায়ক — প্র্যাকটিস শিট",
-      desc: "উচ্চতর গণিত ১ম পত্র • অধ্যায় ১",
-      subject: "math",
-      subjectLabel: "📐 উচ্চতর গণিত",
-      batch: "HSC-2027 / 2028",
-      driveId: ""
-    },
-    {
-      title: "কোষ ও এর গঠন — চিত্রসহ সাজেশন নোট",
-      desc: "জীববিজ্ঞান ১ম পত্র • অধ্যায় ১",
-      subject: "biology",
-      subjectLabel: "🧬 জীববিজ্ঞান",
-      batch: "HSC-2027 / 2028",
-      driveId: ""
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="lg:hidden hidden border-t border-slate-200 bg-white shadow-lg">
+      <nav class="max-w-6xl mx-auto px-4 py-4 grid gap-1 text-base font-semibold text-navy-900">
+        <a href="#home" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">হোম</a>
+        <a href="#courses" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">আমাদের বিষয়সমূহ</a>
+        <a href="#batches" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">HSC ব্যাচ</a>
+        <a href="#system" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">পাঠদান ও পরীক্ষা পদ্ধতি</a>
+        <a href="#notes" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">নোটস ও PDF</a>
+        <a href="#teachers" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">শিক্ষকবৃন্দ</a>
+        <a href="#faq" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">সাধারণ প্রশ্নোত্তর</a>
+        <a href="#contact" class="mobile-nav-link px-3.5 py-2.5 rounded-xl hover:bg-science-50">যোগাযোগ ও ঠিকানা</a>
+        <a href="#admission" class="mobile-nav-link mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-science-600 text-white font-bold">
+          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+          ২০২৭ ব্যাচে ভর্তি আবেদন
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-mesh pt-10 pb-14 lg:pt-16 lg:pb-20 relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Hero Text -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-100/80 text-teal-800 border border-teal-200/80 text-xs sm:text-sm font-bold">
+              <span class="w-2 h-2 rounded-full bg-teal-600 animate-pulse"></span>
+              ২০২৭ শিক্ষাবর্ষ • HSC বিজ্ঞান বিভাগে ভর্তি চলছে
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-bold text-navy-900 leading-[1.18] tracking-tight">
+              স্বপ্ন দেখো বড়,<br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-science-600 to-teal-600">প্রস্তুতি হোক সেরা!</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              একাদশ ও দ্বাদশ শ্রেণির বিজ্ঞান বিভাগের শিক্ষার্থীদের জন্য বিষয়ভিত্তিক আলাদা ক্লাস, বেসিক থেকে গভীর অনুশীলন এবং নিয়মিত সাপ্তাহিক ও মাসিক পরীক্ষার মাধ্যমে বোর্ড পরীক্ষার পূর্ণাঙ্গ প্রস্তুতি।
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#admission" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-science-600 text-white font-bold text-base shadow-glow transition-all hover:-translate-y-0.5">
+                অনলাইন ভর্তি ফর্ম
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="#notes" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-science-50 text-navy-900 border border-slate-200 font-bold text-base shadow-sm transition-all">
+                <i data-lucide="file-text" class="w-4 h-4 text-science-600"></i>
+                ফ্রি ডেমো নোটস দেখো
+              </a>
+            </div>
+
+            <!-- Compact Trust Indicators -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-4 border-t border-slate-200/80 max-w-lg">
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-navy-900">৪টি</div>
+                <div class="text-xs sm:text-sm text-slate-500 font-medium">বিজ্ঞান বিষয়</div>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-science-600">২টি</div>
+                <div class="text-xs sm:text-sm text-slate-500 font-medium">HSC ব্যাচ</div>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-teal-600">নিয়মিত</div>
+                <div class="text-xs sm:text-sm text-slate-500 font-medium">সাপ্তাহিক পরীক্ষা</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Showcase (Self-contained SVG Graphic) -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl p-2.5 bg-white border border-slate-200/80 shadow-card">
+              <div class="relative rounded-2xl overflow-hidden bg-navy-950 aspect-[16/10]">
+                <svg viewBox="0 0 800 500" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="উদ্ভাবন সাইন্স একাডেমি বিজ্ঞান শিক্ষা">
+                  <defs>
+                    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#071526"/>
+                      <stop offset="55%" stop-color="#0F3057"/>
+                      <stop offset="100%" stop-color="#0D6E73"/>
+                    </linearGradient>
+                    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.45"/>
+                      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#FDE68A"/>
+                      <stop offset="50%" stop-color="#F59E0B"/>
+                      <stop offset="100%" stop-color="#D97706"/>
+                    </linearGradient>
+                    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.85"/>
+                      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+                      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.85"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="800" height="500" fill="url(#bgGrad)"/>
+                  <circle cx="330" cy="240" r="190" fill="url(#glowCyan)"/>
+                  <circle cx="640" cy="140" r="140" fill="url(#glowCyan)" opacity="0.5"/>
+                  <!-- DNA / Wave curves -->
+                  <path d="M 30 330 Q 130 220, 230 310 T 430 280 T 630 200 T 790 150" fill="none" stroke="#5EEAD4" stroke-width="2.5" stroke-opacity="0.45"/>
+                  <path d="M 30 280 Q 130 370, 230 260 T 430 240 T 630 260 T 790 190" fill="none" stroke="#93C5FD" stroke-width="2" stroke-opacity="0.4"/>
+                  <!-- Atomic Orbitals -->
+                  <g transform="translate(330, 235)">
+                    <ellipse rx="145" ry="54" transform="rotate(-28)" fill="none" stroke="url(#ringGrad)" stroke-width="3.5" opacity="0.8"/>
+                    <ellipse rx="145" ry="54" transform="rotate(32)" fill="none" stroke="url(#ringGrad)" stroke-width="3.5" opacity="0.75"/>
+                    <ellipse rx="145" ry="54" transform="rotate(88)" fill="none" stroke="url(#ringGrad)" stroke-width="3" opacity="0.6"/>
+                    <!-- Golden Prism Core -->
+                    <polygon points="0,-58 52,32 -52,32" fill="url(#goldGrad)" fill-opacity="0.22" stroke="url(#goldGrad)" stroke-width="3"/>
+                    <polygon points="0,-58 0,32 52,32" fill="#FFFFFF" fill-opacity="0.14"/>
+                    <circle cx="0" cy="-6" r="10" fill="#FDE68A"/>
+                    <!-- Orbiting Electrons -->
+                    <circle cx="122" cy="-38" r="6" fill="#5EEAD4"/>
+                    <circle cx="-116" cy="48" r="5" fill="#FBBF24"/>
+                    <circle cx="28" cy="138" r="5" fill="#93C5FD"/>
+                  </g>
+                  <!-- Subtle Molecular Nodes -->
+                  <g stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5" fill="#5EEAD4">
+                    <line x1="600" y1="140" x2="660" y2="175"/>
+                    <line x1="660" y1="175" x2="715" y2="135"/>
+                    <line x1="660" y1="175" x2="650" y2="245"/>
+                    <circle cx="600" cy="140" r="5"/>
+                    <circle cx="660" cy="175" r="7" fill="#FBBF24"/>
+                    <circle cx="715" cy="135" r="5"/>
+                    <circle cx="650" cy="245" r="5"/>
+                  </g>
+                </svg>
+
+                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-navy-950/20"></div>
+
+                <!-- Top Floating Pill -->
+                <div class="absolute top-4 left-4 inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/95 backdrop-blur-sm text-navy-900 text-xs sm:text-sm font-bold shadow-md">
+                  <i data-lucide="sparkles" class="w-4 h-4 text-gold-500"></i>
+                  HSC-2027 &amp; HSC-2028
+                </div>
+
+                <!-- Bottom Overlay Caption -->
+                <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-end justify-between gap-3">
+                  <div class="text-white">
+                    <p class="text-xs uppercase tracking-wider text-teal-300 font-display font-bold">Science Excellence</p>
+                    <p class="text-base sm:text-lg font-bold">তোমার স্বপ্নের উড়ান, আমাদের হাত ধরে।</p>
+                  </div>
+                  <div class="px-3 py-1.5 rounded-lg bg-gold-400 text-navy-950 text-xs font-extrabold shadow">
+                    আসন সংখ্যা সীমিত
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notice Strip -->
+    <div class="bg-navy-900 text-white border-y border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
+        <div class="flex items-start sm:items-center gap-3">
+          <span class="px-2.5 py-1 rounded-md bg-gold-400 text-navy-950 text-xs font-extrabold shrink-0">নোটিশ</span>
+          <p class="text-sm sm:text-base text-slate-100">
+            ২০২৭ সালের নতুন শিক্ষাবর্ষে একাদশ ও দ্বাদশ শ্রেণির বিজ্ঞান বিভাগের নতুন ব্যাচে ভর্তি চলছে। অসচ্ছল ও মেধাবী শিক্ষার্থীদের জন্য বিশেষ ছাড় রয়েছে।
+          </p>
+        </div>
+        <a href="#admission" class="text-gold-400 hover:text-gold-300 text-sm font-bold inline-flex items-center gap-1 shrink-0">
+          এখনই আবেদন করো
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Interactive Subjects Section -->
+    <section id="courses" class="py-16 lg:py-22 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center mb-12">
+          <span class="inline-block px-3 py-1 rounded-full bg-science-100 text-science-600 text-xs font-bold mb-3">পাঠদান কার্যক্রম</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">বিজ্ঞান বিভাগের ৪টি মূল বিষয়</h2>
+          <p class="text-slate-600 mt-2.5 text-base">বিজ্ঞান বিভাগের প্রতিটি বিষয়ে আলাদা ক্লাস — যেকোনো বিষয়ে ক্লিক করে নোটস দেখো</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5" id="subjectCards">
+          <button type="button" data-subject="physics" class="subject-card text-left p-6 rounded-2xl border border-slate-200 bg-white hover:border-science-500 hover:shadow-soft transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-science-100 text-science-600 grid place-items-center mb-4 group-hover:scale-105 transition-transform">
+              <i data-lucide="atom" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900">পদার্থবিজ্ঞান</h3>
+            <p class="text-sm text-slate-500 mt-1.5">তত্ত্ব, গাণিতিক সমস্যা ও ব্যবহারিক ধারণা</p>
+            <span class="inline-flex items-center gap-1 text-xs font-bold text-science-600 mt-4">
+              নোটস দেখো <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </button>
+
+          <button type="button" data-subject="chemistry" class="subject-card text-left p-6 rounded-2xl border border-slate-200 bg-white hover:border-teal-500 hover:shadow-soft transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 grid place-items-center mb-4 group-hover:scale-105 transition-transform">
+              <i data-lucide="flask-conical" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900">রসায়ন</h3>
+            <p class="text-sm text-slate-500 mt-1.5">মৌলিক ধারণা, বিক্রিয়া ও গাণিতিক সমস্যা</p>
+                 <span class="inline-flex items-center gap-1 text-xs font-bold text-teal-700 mt-4">
+              নোটস দেখো <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </button>
+
+          <button type="button" data-subject="math" class="subject-card text-left p-6 rounded-2xl border border-slate-200 bg-white hover:border-indigo-500 hover:shadow-soft transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-700 grid place-items-center mb-4 group-hover:scale-105 transition-transform">
+              <i data-lucide="sigma" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900">উচ্চতর গণিত</h3>
+            <p class="text-sm text-slate-500 mt-1.5">সূত্র, প্রয়োগ ও ধাপে ধাপে সমস্যার সমাধান</p>
+            <span class="inline-flex items-center gap-1 text-xs font-bold text-indigo-700 mt-4">
+              নোটস দেখো <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </button>
+
+          <button type="button" data-subject="biology" class="subject-card text-left p-6 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-soft transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 grid place-items-center mb-4 group-hover:scale-105 transition-transform">
+              <i data-lucide="dna" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-navy-900">জীববিজ্ঞান</h3>
+            <p class="text-sm text-slate-500 mt-1.5">চিত্র, ব্যাখ্যা ও গুরুত্বপূর্ণ বিষয়ভিত্তিক আলোচনা</p>
+            <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 mt-4">
+              নোটস দেখো <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Batches Section -->
+    <section id="batches" class="py-16 lg:py-22 bg-slate-50 border-y border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center mb-12">
+          <span class="inline-block px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold mb-3">ব্যাচ প্রোগ্রাম</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">আমাদের HSC ব্যাচসমূহ</h2>
+          <p class="text-slate-600 mt-2.5 text-base">তোমার শ্রেণি ও লক্ষ্য অনুযায়ী সঠিক ব্যাচ বেছে নাও</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+          <!-- HSC 2027 -->
+          <div class="rounded-3xl bg-gradient-to-br from-navy-950 via-navy-900 to-science-600 text-white p-7 sm:p-9 shadow-card relative overflow-hidden flex flex-col justify-between">
+            <div class="absolute -top-12 -right-12 w-44 h-44 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-display font-bold tracking-wider uppercase">HSC Second Year</span>
+                <span class="px-3 py-1 rounded-full bg-gold-400 text-navy-950 text-xs font-extrabold">দ্বিতীয় বর্ষ</span>
+              </div>
+              <h3 class="text-3xl sm:text-4xl font-display font-extrabold">HSC-2027</h3>
+              <p class="text-slate-200 mt-2.5 text-base">দ্বাদশ শ্রেণির শিক্ষার্থীদের জন্য বোর্ড পরীক্ষামুখী পূর্ণাঙ্গ ও নিবিড় প্রস্তুতি কার্যক্রম।</p>
+
+              <ul class="mt-6 space-y-2.5 text-sm sm:text-base text-slate-100">
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                  পদার্থবিজ্ঞান, রসায়ন, উচ্চতর গণিত ও জীববিজ্ঞানের আলাদা ক্লাস
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                  সাপ্তাহিক (MCQ ও সৃজনশীল) এবং মাসিক মূল্যায়ন পরীক্ষা
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                  বেসিক ক্লাসের পর বিশেষ টেস্ট পেপার সমাধান ক্লাস
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                  Facebook প্রাইভেট গ্রুপ ও WhatsApp গ্রুপ সাপোর্ট
+                </li>
+              </ul>
+            </div>
+          <div class="mt-8 pt-5 border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
+              <span class="text-xs sm:text-sm text-slate-300">ভর্তি চলছে • আসন সীমিত</span>
+              <button type="button" data-select-batch="HSC-2027 (দ্বিতীয় বর্ষ)" class="batch-cta-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold-400 hover:bg-gold-500 text-navy-950 font-bold text-sm transition-colors">
+                HSC-2027 এ আবেদন
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- HSC 2028 -->
+          <div class="rounded-3xl bg-gradient-to-br from-teal-700 via-teal-600 to-cyan-600 text-white p-7 sm:p-9 shadow-card relative overflow-hidden flex flex-col justify-between">
+            <div class="absolute -bottom-12 -right-12 w-44 h-44 rounded-full bg-white/15 blur-2xl pointer-events-none"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-display font-bold tracking-wider uppercase">HSC First Year</span>
+                <span class="px-3 py-1 rounded-full bg-white text-teal-800 text-xs font-extrabold">প্রথম বর্ষ</span>
+              </div>
+              <h3 class="text-3xl sm:text-4xl font-display font-extrabold">HSC-2028</h3>
+              <p class="text-teal-50 mt-2.5 text-base">একাদশ শ্রেণি থেকেই মজবুত বেসিক ও ধাপে ধাপে শক্তিশালী একাডেমিক ভিত্তি গঠনের ব্যাচ।</p>
+
+              <ul class="mt-6 space-y-2.5 text-sm sm:text-base text-teal-50">
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-300 shrink-0"></i>
+                  জিরো বেসিক থেকে প্রতিটি অধ্যায়ের সহজ ও গভীর ব্যাখ্যা
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-300 shrink-0"></i>
+                  অধ্যায়ভিত্তিক প্রিন্ট-রেডি হ্যান্ডনোট ও গাণিতিক শিট
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-300 shrink-0"></i>
+                  নিয়মিত সাপ্তাহিক ও মাসিক পরীক্ষার মাধ্যমে ধারাবাহিক উন্নতি
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-300 shrink-0"></i>
+                  অসচ্ছল ও মেধাবী শিক্ষার্থীদের জন্য বিশেষ ছাড়
+                </li>
+              </ul>
+            </div>
+     <div class="mt-8 pt-5 border-t border-white/20 flex flex-wrap items-center justify-between gap-3">
+              <span class="text-xs sm:text-sm text-teal-100">নতুন ব্যাচ • ভর্তি চলছে</span>
+              <button type="button" data-select-batch="HSC-2028 (প্রথম বর্ষ)" class="batch-cta-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-teal-900 font-bold text-sm transition-colors">
+                HSC-2028 এ আবেদন
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic System & Why Us Section -->
+    <section id="system" class="py-16 lg:py-22 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center mb-12">
+          <span class="inline-block px-3 py-1 rounded-full bg-gold-100 text-amber-800 text-xs font-bold mb-3">আমাদের পাঠদান পদ্ধতি</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">কেন উদ্ভাবন সাইন্স একাডেমি আলাদা?</h2>
+          <p class="text-slate-600 mt-2.5 text-base">বেসিক শেখা থেকে বোর্ড পরীক্ষার পূর্ণ প্রস্তুতি — ৪ ধাপের সুশৃঙ্খল একাডেমিক কাঠামো</p>
+        </div>
+
+        <!-- 4-Step Roadmap -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+          <div class="p-6 rounded-2xl bg-science-50 border border-science-100 relative">
+            <span class="text-xs font-display font-extrabold text-science-600 bg-white px-2.5 py-1 rounded-lg border border-science-100">ধাপ ০১</span>
+            <h3 class="text-lg font-bold text-navy-900 mt-4">বেসিক কনসেপ্ট ক্লাস</h3>
+            <p class="text-sm text-slate-600 mt-1.5">প্রতিটি বিষয়ের জন্য আলাদা ক্লাসে মৌলিক ধারণা ও গাণিতিক সূত্র হাতে-কলমে পরিষ্কার করা।</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-teal-50/70 border border-teal-100 relative">
+            <span class="text-xs font-display font-extrabold text-teal-700 bg-white px-2.5 py-1 rounded-lg border border-teal-100">ধাপ ০২</span>
+            <h3 class="text-lg font-bold text-navy-900 mt-4">সাপ্তাহিক পরীক্ষা</h3>
+            <p class="text-sm text-slate-600 mt-1.5">প্রতি সপ্তাহে অধ্যায়ভিত্তিক MCQ ও সৃজনশীল পরীক্ষার মাধ্যমে পড়া তাৎক্ষণিক যাচাই।</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-indigo-50/70 border border-indigo-100 relative">
+            <span class="text-xs font-display font-extrabold text-indigo-700 bg-white px-2.5 py-1 rounded-lg border border-indigo-100">ধাপ ০৩</span>
+            <h3 class="text-lg font-bold text-navy-900 mt-4">মাসিক মূল্যায়ন</h3>
+            <p class="text-sm text-slate-600 mt-1.5">পুরো মাসের সিলেবাসের ওপর বড় পরীক্ষা ও দুর্বল দিক চিহ্নিত করে ব্যক্তিগত গাইডলাইন।</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-amber-50/80 border border-amber-100 relative">
+            <span class="text-xs font-display font-extrabold text-amber-800 bg-white px-2.5 py-1 rounded-lg border border-amber-100">ধাপ ০৪</span>
+            <h3 class="text-lg font-bold text-navy-900 mt-4">টেস্ট পেপার সলভ</h3>
+            <p class="text-sm text-slate-600 mt-1.5">বেসিক সিলেবাস শেষে বোর্ড প্রশ্ন ও টেস্ট পেপার সমাধানের বিশেষ ক্লাস।</p>
+          </div>
+        </div>
+       <!-- 6 Core Strengths -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:shadow-soft transition-shadow flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-science-100 text-science-600 grid place-items-center shrink-0">
+              <i data-lucide="book-open" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-navy-900 text-lg">বিষয়ভিত্তিক আলাদা ক্লাস</h3>
+              <p class="text-sm text-slate-600 mt-1">প্রতিটি বিজ্ঞান বিষয়ের জন্য পৃথক রুটিন ও আলাদা পাঠদান ব্যবস্থা।</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:shadow-soft transition-shadow flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-teal-100 text-teal-700 grid place-items-center shrink-0">
+              <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-navy-900 text-lg">নিয়মিত পরীক্ষা ও ফলাফল</h3>
+              <p class="text-sm text-slate-600 mt-1">সাপ্তাহিক ও মাসিক পরীক্ষার মাধ্যমে ধারাবাহিক প্রস্তুতি যাচাই।</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:shadow-soft transition-shadow flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 grid place-items-center shrink-0">
+              <i data-lucide="target" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-navy-900 text-lg">বেসিক থেকে প্রস্তুতি</h3>
+              <p class="text-sm text-slate-600 mt-1">মুখস্থ নয়, মূল ধারণা পরিষ্কার করে সৃজনশীল ও গাণিতিক দক্ষতা বৃদ্ধি।</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:shadow-soft transition-shadow flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-800 grid place-items-center shrink-0">
+              <i data-lucide="file-check-2" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-navy-900 text-lg">অধ্যায়ভিত্তিক PDF নোটস</h3>
+              <p class="text-sm text-slate-600 mt-1">বোর্ড এনালাইসিস, সূত্র, চিত্র ও ক/খ সাজেশনসহ সাজানো হ্যান্ডনোট।</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:shadow-soft transition-shadow flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 grid place-items-center shrink-0">
+              <i data-lucide="users" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-navy-900 text-lg">অনলাইন গ্রুপ সাপোর্ট</h3>
+              <p class="text-sm text-slate-600 mt-1">Facebook প্রাইভেট গ্রুপ ও WhatsApp গ্রুপে সার্বক্ষণিক পড়াশোনার সহায়তা।</p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:shadow-soft transition-shadow flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 grid place-items-center shrink-0">
+              <i data-lucide="award" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-navy-900 text-lg">বিশেষ ছাড়ের ব্যবস্থা</h3>
+              <p class="text-sm text-slate-600 mt-1">অসচ্ছল ও মেধাবী শিক্ষার্থীদের জন্য বিশেষ ছাড়ের সুযোগ।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Study Materials / Notes Hub -->
+    <section id="notes" class="py-16 lg:py-22 bg-slate-50 border-y border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center mb-10">
+          <span class="inline-block px-3 py-1 rounded-full bg-science-100 text-science-600 text-xs font-bold mb-3">স্টাডি ম্যাটেরিয়ালস</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">নোটস ও পিডিএফ লাইব্রেরি</h2>
+          <p class="text-slate-600 mt-2.5 text-base">অধ্যায়ভিত্তিক হ্যান্ডনোট, সাজেশন ও প্র্যাকটিস শিট — Google Drive থেকে সরাসরি দেখো বা ডাউনলোড করো</p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-sm mb-7 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="বিষয় নির্বাচন করুন" id="notesTabs">
+            <button type="button" data-filter="all" class="note-tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-science-600 text-white shadow-sm transition-all">সব বিষয়</button>
+            <button type="button" data-filter="physics" class="note-tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-slate-100 text-navy-900 hover:bg-science-50 transition-all">পদার্থবিজ্ঞান</button>
+            <button type="button" data-filter="chemistry" class="note-tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-slate-100 text-navy-900 hover:bg-science-50 transition-all">রসায়ন</button>
+            <button type="button" data-filter="math" class="note-tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-slate-100 text-navy-900 hover:bg-science-50 transition-all">উচ্চতর গণিত</button>
+            <button type="button" data-filter="biology" class="note-tab-btn px-4 py-2 rounded-xl text-sm font-bold bg-slate-100 text-navy-900 hover:bg-science-50 transition-all">জীববিজ্ঞান</button>
+          </div>
+
+          <div class="relative lg:w-72">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input
+              type="text"
+              id="notesSearchInput"
+              placeholder="অধ্যায় বা টপিক খুঁজুন..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-science-500 focus:outline-none text-sm text-navy-900"
+            >
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between text-xs sm:text-sm text-slate-500 mb-4 px-1">
+          <span id="notesCountLabel">মোট ৪টি নোট পাওয়া গেছে</span>
+          <span class="inline-flex items-center gap-1.5 text-teal-700 font-semibold">
+            <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+            ফ্রি ডেমো PDF উন্মুক্ত
+          </span>
+        </div>
+
+        <!-- Notes Cards Grid -->
+        <div id="notesGrid" class="grid md:grid-cols-2 gap-5"></div>
+
+        <!-- Google Drive Folders Bar -->
+        <div class="mt-8 p-5 sm:p-6 rounded-2xl bg-white border border-slate-200 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-science-100 text-science-600 grid place-items-center shrink-0">
+              <i data-lucide="folder-open" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <strong class="block text-navy-900 text-base">Google Drive বিষয়ভিত্তিক ফোল্ডার</strong>
+              <span class="text-xs sm:text-sm text-slate-500">সব অধ্যায়ের নোট ও প্র্যাকটিস শিট একসাথে পেতে ফোল্ডার ওপেন করো</span>
+            </div>
+          </div>
+          <div id="folderLinks" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </section>
+    <!-- Teachers Section -->
+    <section id="teachers" class="py-16 lg:py-22 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center mb-12">
+          <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-xs font-bold mb-3">পরিচালনা ও পাঠদান</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">আমাদের শিক্ষকবৃন্দ</h2>
+          <p class="text-slate-600 mt-2.5 text-base">অভিজ্ঞ ও যত্নশীল শিক্ষকদের সরাসরি তত্ত্বাবধানে প্রতিটি শিক্ষার্থীর প্রস্তুতি</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <!-- Teacher 1: Akash Mondal -->
+          <div class="p-7 rounded-3xl border border-slate-200 bg-white hover:shadow-card transition-all flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-navy-900 to-science-600 text-white grid place-items-center shrink-0 shadow-md">
+              <span class="text-3xl font-bold">আ</span>
+            </div>
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-science-100 text-science-700 text-xs font-bold">
+                পরিচালক ও শিক্ষক
+              </div>
+              <h3 class="text-2xl font-bold text-navy-900">আকাশ মণ্ডল</h3>
+              <p class="text-science-600 font-bold text-sm">পদার্থবিজ্ঞান ও রসায়ন</p>
+              <p class="text-slate-500 text-sm font-sans">Department of Physics, Dhaka College</p>
+            </div>
+          </div>
+
+          <!-- Teacher 2: Abdur Rahman Shimul -->
+          <div class="p-7 rounded-3xl border border-slate-200 bg-white hover:shadow-card transition-all flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-teal-700 to-cyan-600 text-white grid place-items-center shrink-0 shadow-md">
+              <span class="text-3xl font-bold">আ</span>
+            </div>
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-teal-100 text-teal-800 text-xs font-bold">
+                পরিচালক ও শিক্ষক
+              </div>
+              <h3 class="text-2xl font-bold text-navy-900">আব্দুর রহমান শিমুল</h3>
+              <p class="text-teal-700 font-bold text-sm">উচ্চতর গণিত ও জীববিজ্ঞান</p>
+              <p class="text-slate-500 text-sm font-sans">Department of Math, Tejgaon College</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 lg:py-22 bg-slate-50 border-t border-slate-200/70">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10">
+          <span class="inline-block px-3 py-1 rounded-full bg-science-100 text-science-600 text-xs font-bold mb-3">সাধারণ প্রশ্নোত্তর</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">ভর্তি ও ক্লাস সম্পর্কে কিছু প্রশ্ন</h2>
+        </div>
+
+        <div class="space-y-3" id="faqList">
+          <div class="faq-item open bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 hover:bg-slate-50 transition-colors">
+              <span>কীভাবে নতুন ব্যাচে ভর্তি হতে পারব?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-6 pb-5 text-sm sm:text-base text-slate-600">
+                  নিচের অনলাইন ভর্তি ফর্ম পূরণ করে সরাসরি WhatsApp-এ পাঠাতে পারো অথবা সরাসরি আমাদের ক্যাম্পাসে (বিল্লাল সুপার মার্কেট, ডি-এন কলেজ রোড, নবাবগঞ্জ) যোগাযোগ করে ভর্তি নিশ্চিত করতে পারো।
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 hover:bg-slate-50 transition-colors">
+              <span>কোন কোন শ্রেণি ও ব্যাচের জন্য ক্লাস চালু আছে?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-6 pb-5 text-sm sm:text-base text-slate-600">
+                  বর্তমানে একাদশ শ্রেণির জন্য HSC-2028 (প্রথম বর্ষ) এবং দ্বাদশ শ্রেণির জন্য HSC-2027 (দ্বিতীয় বর্ষ) — বিজ্ঞান বিভাগের এই দুটি ব্যাচে পদার্থবিজ্ঞান, রসায়ন, উচ্চতর গণিত ও জীববিজ্ঞান পড়ানো হয়।
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 hover:bg-slate-50 transition-colors">
+              <span>পরীক্ষা ও টেস্ট পেপার সমাধানের ব্যবস্থা কেমন?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-6 pb-5 text-sm sm:text-base text-slate-600">
+                  প্রতি সপ্তাহে অধ্যায়ভিত্তিক MCQ ও সৃজনশীল পরীক্ষা এবং প্রতি মাসে মাসিক মূল্যায়ন পরীক্ষা নেওয়া হয়। বেসিক ক্লাস শেষ হওয়ার পর বোর্ড স্ট্যান্ডার্ড টেস্ট পেপার সমাধানের বিশেষ ক্লাস পরিচালিত হয়।
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 hover:bg-slate-50 transition-colors">
+              <span>মেধাবী বা অসচ্ছল শিক্ষার্থীদের জন্য কি কোনো ছাড় আছে?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <p class="px-6 pb-5 text-sm sm:text-base text-slate-600">
+                  হ্যাঁ, অসচ্ছল ও মেধাবী শিক্ষার্থীদের জন্য উদ্ভাবন সাইন্স একাডেমিতে বিশেষ ছাড়ের ব্যবস্থা রয়েছে। ভর্তির সময় সরাসরি শিক্ষকদের সাথে কথা বললে বিস্তারিত জানানো হবে।
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Online Admission Inquiry Form Section -->
+    <section id="admission" class="py-16 lg:py-22 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="rounded-3xl bg-gradient-to-br from-navy-950 via-navy-900 to-science-700 p-6 sm:p-10 lg:p-12 shadow-card text-white">
+          <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <!-- Left Pitch -->
+            <div class="lg:col-span-5 space-y-5">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-400/20 text-gold-300 border border-gold-400/30 text-xs font-bold">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                অনলাইন ভর্তি আবেদন
+              </span>
+              <h2 class="text-3xl sm:text-4xl font-bold leading-tight">
+                তোমার স্বপ্নের উড়ান,<br>আমাদের হাত ধরে।
+              </h2>
+              <p class="text-slate-200 text-base leading-relaxed">
+                নিচের ফর্মটি পূরণ করলে তোমার তথ্যসহ একটি সাজানো মেসেজ তৈরি হবে, যা এক ক্লিকেই আমাদের অফিসিয়াল WhatsApp নম্বরে পাঠিয়ে সিট বুক করতে পারবে।
+              </p>
+
+              <div class="space-y-3 pt-2 text-sm text-slate-200">
+                <div class="flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-white/10 grid place-items-center shrink-0">
+                    <i data-lucide="phone-call" class="w-4 h-4 text-gold-400"></i>
+                  </div>
+                  <div>
+                    <span class="block text-xs text-slate-300">সরাসরি কথা বলো</span>
+                    <a href="tel:+8801881301199" class="font-display font-bold text-white hover:text-gold-400">01881-301199</a>
+                    <span class="mx-1.5 text-slate-400">|</span>
+                    <a href="tel:+8801880225739" class="font-display font-bold text-white hover:text-gold-400">01880-225739</a>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-white/10 grid place-items-center shrink-0">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-teal-400"></i>
+                  </div>
+                  <div>
+                    <span class="block text-xs text-slate-300">ক্যাম্পাস ঠিকানা</span>
+                    <span>বিল্লাল সুপার মার্কেট, ডি-এন কলেজ রোড, নবাবগঞ্জ, ঢাকা-১৩২০</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Form -->
+            <div class="lg:col-span-7 bg-white text-navy-900 rounded-2xl p-6 sm:p-8 shadow-xl">
+              <form id="admissionForm" class="space-y-4" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="studentName" class="block text-sm font-bold text-navy-900 mb-1.5">শিক্ষার্থীর নাম *</label>
+                    <input type="text" id="studentName" required placeholder="যেমন: তানভীর আহমেদ" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-science-500 focus:outline-none text-sm">
+                  </div>
+                  <div>
+                    <label for="studentPhone" class="block text-sm font-bold text-navy-900 mb-1.5">মোবাইল নম্বর *</label>
+                    <input type="tel" id="studentPhone" required placeholder="01XXX-XXXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-science-500 focus:outline-none text-sm font-sans">
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="studentCollege" class="block text-sm font-bold text-navy-900 mb-1.5">কলেজের নাম</label>
+                    <input type="text" id="studentCollege" placeholder="যেমন: দোহার-নবাবগঞ্জ কলেজ" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-science-500 focus:outline-none text-sm">
+                  </div>
+                  <div>
+                    <label for="studentBatch" class="block text-sm font-bold text-navy-900 mb-1.5">ব্যাচ নির্বাচন *</label>
+                    <select id="studentBatch" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:border-science-500 focus:outline-none text-sm font-semibold">
+                      <option value="HSC-2027 (দ্বিতীয় বর্ষ)">HSC-2027 (দ্বিতীয় বর্ষ)</option>
+                      <option value="HSC-2028 (প্রথম বর্ষ)">HSC-2028 (প্রথম বর্ষ)</option>
+                    </select>
+                  </div>
+                </div>
+      <div>
+                  <span class="block text-sm font-bold text-navy-900 mb-2">আগ্রহী বিষয়সমূহ *</span>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 cursor-pointer hover:bg-science-50 text-sm font-semibold">
+                      <input type="checkbox" name="subjects" value="পদার্থবিজ্ঞান" checked class="w-4 h-4 accent-science-600 rounded">
+                      পদার্থবিজ্ঞান
+                    </label>
+                    <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 cursor-pointer hover:bg-science-50 text-sm font-semibold">
+                      <input type="checkbox" name="subjects" value="রসায়ন" checked class="w-4 h-4 accent-science-600 rounded">
+                      রসায়ন
+                    </label>
+                    <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 cursor-pointer hover:bg-science-50 text-sm font-semibold">
+                      <input type="checkbox" name="subjects" value="উচ্চতর গণিত" checked class="w-4 h-4 accent-science-600 rounded">
+                      উচ্চতর গণিত
+                    </label>
+                    <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 cursor-pointer hover:bg-science-50 text-sm font-semibold">
+                      <input type="checkbox" name="subjects" value="জীববিজ্ঞান" checked class="w-4 h-4 accent-science-600 rounded">
+                      জীববিজ্ঞান
+                    </label>
+                  </div>
+                </div>
+
+                <p id="formError" class="hidden text-sm font-semibold text-rose-600 bg-rose-50 border border-rose-200 px-3.5 py-2 rounded-xl"></p>
+
+                <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-science-600 hover:bg-navy-900 text-white font-bold text-base shadow-md transition-all inline-flex items-center justify-center gap-2">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  ভর্তি আবেদন প্রস্তুত করো
+                </button>
+              </form>
+
+              <!-- Form Output / WhatsApp Handoff -->
+              <div id="admissionSuccess" class="hidden mt-5 p-4 sm:p-5 rounded-2xl bg-teal-50 border border-teal-200 space-y-3">
+                <div class="flex items-center gap-2 text-teal-800 font-bold text-sm sm:text-base">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-600 shrink-0"></i>
+                  তোমার ভর্তি আবেদন মেসেজ প্রস্তুত!
+                </div>
+                <pre id="generatedMessage" class="whitespace-pre-wrap text-xs sm:text-sm bg-white p-3.5 rounded-xl border border-teal-100 text-slate-700 font-bengali"></pre>
+                <div class="flex flex-wrap gap-2.5">
+                  <a id="whatsappSendLink" href="https://wa.me/8801881301199" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold transition-colors">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    WhatsApp-এ পাঠাও
+                  </a>
+                  <button type="button" id="copyMsgBtn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-navy-900 border border-slate-200 text-sm font-bold transition-colors">
+                    <i data-lucide="copy" class="w-4 h-4"></i>
+                    মেসেজ কপি করো
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 lg:py-20 bg-slate-50 border-t border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center mb-10">
+          <span class="inline-block px-3 py-1 rounded-full bg-science-100 text-science-600 text-xs font-bold mb-3">যোগাযোগ</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900">ক্যাম্পাস ঠিকানা ও হেল্পলাইন</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between gap-5">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-science-100 text-science-600 grid place-items-center mb-4">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-xl font-bold text-navy-900 mb-2">আমাদের ঠিকানা</h3>
+              <p class="text-slate-600 leading-relaxed">
+                বিল্লাল সুপার মার্কেট, ডি-এন কলেজ রোড<br>
+                কলেজ মাঠের বিপরীতে, নবাবগঞ্জ<br>
+                ঢাকা-১৩২০, বাংলাদেশ
+              </p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=DN+College+Road+Nawabganj+Dhaka+1320" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-science-600 hover:text-navy-900">
+              <i data-lucide="navigation" class="w-4 h-4"></i>
+              Google Maps-এ লোকেশন দেখো
+            </a>
+          </div>
+
+          <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between gap-5">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-teal-100 text-teal-700 grid place-items-center mb-4">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-xl font-bold text-navy-900 mb-2">সরাসরি যোগাযোগ</h3>
+              <div class="space-y-2">
+                <p>
+                  <a href="tel:+8801881301199" class="font-display font-bold text-lg text-navy-900 hover:text-science-600 transition-colors">01881-301199</a>
+                  <span class="text-xs text-slate-500 ml-2">(কল ও WhatsApp)</span>
+                </p>
+                <p>
+                  <a href="tel:+8801880225739" class="font-display font-bold text-lg text-navy-900 hover:text-science-600 transition-colors">01880-225739</a>
+                  <span class="text-xs text-slate-500 ml-2">(হেল্পলাইন)</span>
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://wa.me/8801881301199" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold transition-colors">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                WhatsApp মেসেজ পাঠাও
+              </a>
+              <a href="tel:+8801881301199" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-science-50 hover:bg-science-100 text-navy-900 text-sm font-bold transition-colors">
+                <i data-lucide="phone" class="w-4 h-4 text-science-600"></i>
+                কল করো
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+ <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-300 pt-12 pb-8 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <strong class="text-xl text-white block">উদ্ভাবন সাইন্স একাডেমি</strong>
+          <p class="text-sm text-slate-400 mt-1">তোমার স্বপ্নের উড়ান, আমাদের হাত ধরে।</p>
+        </div>
+        <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
+          <a href="#home" class="hover:text-white transition-colors">হোম</a>
+          <a href="#courses" class="hover:text-white transition-colors">বিষয়সমূহ</a>
+          <a href="#batches" class="hover:text-white transition-colors">ব্যাচ</a>
+          <a href="#notes" class="hover:text-white transition-colors">নোটস ও PDF</a>
+          <a href="#teachers" class="hover:text-white transition-colors">শিক্ষকবৃন্দ</a>
+          <a href="#admission" class="hover:text-gold-400 transition-colors">ভর্তি আবেদন</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+        <p>© <span id="year">2027</span> Udbhaban Science Academy. All Rights Reserved.</p>
+        <p>নবাবগঞ্জ, ঢাকা-১৩২০, বাংলাদেশ</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top Floating Button -->
+  <button id="scrollTopBtn" type="button" aria-label="উপরে যান" class="fixed bottom-5 right-5 z-30 w-11 h-11 rounded-full bg-navy-900 hover:bg-science-600 text-white shadow-lg grid place-items-center opacity-0 pointer-events-none transition-all duration-200">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-navy-900 text-white text-sm font-semibold shadow-xl opacity-0 pointer-events-none transition-opacity duration-200"></div>
+
+  <script>
+    // =========================================================================
+    // ১. Google Drive নোটস ও ফোল্ডার কনফিগারেশন (নতুন PDF যোগ করতে এখানে এডিট করো)
+    // =========================================================================
+    const NOTES_DATA = [
+      {
+        title: "পরিমাণগত রসায়ন — সম্পূর্ণ বেসিক নোটস (ফ্রি ডেমো)",
+        desc: "রসায়ন ২য় পত্র • অধ্যায় ৩ • ১৩ পৃষ্ঠা (বোর্ড এনালাইসিস, থিউরী, সূত্র, চিত্র ও গাণিতিক সমাধান)",
+        subject: "chemistry",
+        subjectLabel: "রসায়ন ২য় পত্র • ফ্রি ডেমো",
+        batch: "HSC-2027 / 2028",
+        driveId: "1upi_Z0OXXd4c-cXkmYVtju0It30QVhXr"
+      },
+      {
+        title: "ভেক্টর — সম্পূর্ণ অধ্যায় নোট ও গাণিতিক সমস্যা",
+        desc: "পদার্থবিজ্ঞান ১ম পত্র • অধ্যায় ২ • বোর্ড স্ট্যান্ডার্ড ক/খ সাজেশন ও গাণিতিক সমাধান",
+        subject: "physics",
+        subjectLabel: "পদার্থবিজ্ঞান ১ম পত্র",
+        batch: "HSC-2027 / 2028",
+        driveId: ""
+      },
+      {
+        title: "ম্যাট্রিক্স ও নির্ণায়ক — প্র্যাকটিস শিট",
+        desc: "উচ্চতর গণিত ১ম পত্র • অধ্যায় ১ • সূত্র ও ধাপে ধাপে সমাধান",
+        subject: "math",
+        subjectLabel: "উচ্চতর গণিত ১ম পত্র",
+        batch: "HSC-2027 / 2028",
+        driveId: ""
+      },
+      {
+        title: "কোষ ও এর গঠন — চিত্রসহ সাজেশন নোট",
+        desc: "জীববিজ্ঞান ১ম পত্র • অধ্যায় ১ • গুরুত্বপূর্ণ চিত্র ও ব্যাখ্যা",
+        subject: "biology",
+        subjectLabel: "জীববিজ্ঞান ১ম পত্র",
+        batch: "HSC-2027 / 2028",
+        driveId: ""
+      }
+    ];
+const DRIVE_FOLDERS = [
+      { label: "পদার্থবিজ্ঞান", url: "" },
+      { label: "রসায়ন", url: "" },
+      { label: "উচ্চতর গণিত", url: "" },
+      { label: "জীববিজ্ঞান", url: "" }
+    ];
+
+    // =========================================================================
+    // ২. অ্যাপ স্টেট ও UI ফাংশন
+    // =========================================================================
+    let currentFilter = 'all';
+    let currentSearch = '';
+    let toastTimer = null;
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2600);
     }
-  ];
 
-  // বিষয়ভিত্তিক Google Drive ফোল্ডার লিংক (Share -> Anyone with the link)
-  const DRIVE_FOLDERS = [
-    { label: "⚛ পদার্থবিজ্ঞান", url: "" },
-    { label: "🧪 রসায়ন", url: "" },
-    { label: "📐 উচ্চতর গণিত", url: "" },
-    { label: "🧬 জীববিজ্ঞান", url: "" }
-  ];
+    function setNotesFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.note-tab-btn').forEach(btn => {
+        const isActive = btn.dataset.filter === filter;
+        btn.classList.toggle('bg-science-600', isActive);
+        btn.classList.toggle('text-white', isActive);
+        btn.classList.toggle('shadow-sm', isActive);
+        btn.classList.toggle('bg-slate-100', !isActive);
+        btn.classList.toggle('text-navy-900', !isActive);
+      });
+      renderNotes();
+    }
 
-  const notesGrid = document.getElementById('notesGrid');
-  const folderLinks = document.getElementById('folderLinks');
+    function renderNotes() {
+      const grid = document.getElementById('notesGrid');
+      const countLabel = document.getElementById('notesCountLabel');
+      if (!grid) return;
 
-  function renderNotes(filter = 'all') {
-    if (!notesGrid) return;
-    const filtered = filter === 'all'
-      ? NOTES_DATA
-      : NOTES_DATA.filter(item => item.subject === filter);
+      const query = currentSearch.trim().toLowerCase();
+      const filtered = NOTES_DATA.filter(item => {
+        const matchesSubject = currentFilter === 'all' || item.subject === currentFilter;
+        const matchesQuery = !query ||
+          item.title.toLowerCase().includes(query) ||
+          item.desc.toLowerCase().includes(query) ||
+          item.subjectLabel.toLowerCase().includes(query);
+        return matchesSubject && matchesQuery;
+      });
 
-    notesGrid.innerHTML = filtered.map(item => {
-      const driveId = (item.driveId || '').trim();
-      const localPath = (item.localPath || '').trim();
-
-      let actionsHtml = `<span class="note-btn soon">⏳ শীঘ্রই আপলোড হবে</span>`;
-      if (driveId) {
-        const viewUrl = `https://drive.google.com/file/d/${driveId}/view`;
-        const downloadUrl = `https://drive.google.com/uc?export=download&id=${driveId}`;
-        actionsHtml = `<a class="note-btn view" href="${viewUrl}" target="_blank" rel="noopener">👁 দেখুন</a>
-           <a class="note-btn download" href="${downloadUrl}" target="_blank" rel="noopener">⬇ PDF ডাউনলোড</a>`;
-      } else if (localPath) {
-        actionsHtml = `<a class="note-btn view" href="${localPath}" target="_blank" rel="noopener">👁 দেখুন</a>
-           <a class="note-btn download" href="${localPath}" download>⬇ PDF ডাউনলোড</a>`;
+      if (countLabel) {
+        countLabel.textContent = `মোট ${filtered.length}টি নোট পাওয়া গেছে`;
       }
 
-      return `
-        <article class="note-card">
-          <div>
-            <div class="note-meta">
-              <span class="note-badge">${item.subjectLabel}</span>
-              <span class="note-batch">${item.batch}</span>
-            </div>
-            <h3>${item.title}</h3>
-            <p>${item.desc}</p>
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 bg-white rounded-2xl border border-slate-200 p-8 text-center">
+            <p class="text-navy-900 font-bold text-base">কোনো নোট পাওয়া যায়নি</p>
+            <p class="text-sm text-slate-500 mt-1">অন্য কোনো শব্দ দিয়ে খুঁজুন অথবা "সব বিষয়" নির্বাচন করুন।</p>
           </div>
-          <div class="note-actions">${actionsHtml}</div>
-        </article>
-      `;
-    }).join('');
-  }
+        `;
+        return;
+      }
+grid.innerHTML = filtered.map(item => {
+        const driveId = (item.driveId || '').trim();
+        let actionsHtml = `
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 text-slate-500 text-xs font-bold">
+            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+            শীঘ্রই আপলোড হবে
+          </span>
+        `;
 
-  function renderFolders() {
-    if (!folderLinks) return;
-    folderLinks.innerHTML = DRIVE_FOLDERS.map(folder => {
-      const hasUrl = Boolean(folder.url && folder.url.trim());
-      return hasUrl
-        ? `<a class="folder-chip" href="${folder.url.trim()}" target="_blank" rel="noopener">${folder.label} ↗</a>`
-        : `<span class="folder-chip disabled" title="লিংক শীঘ্রই যুক্ত হবে">${folder.label}</span>`;
-    }).join('');
-  }
+        if (driveId) {
+          const viewUrl = `https://drive.google.com/file/d/${driveId}/view`;
+          const downloadUrl = `https://drive.google.com/uc?export=download&id=${driveId}`;
+          actionsHtml = `
+            <a href="${viewUrl}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-science-50 hover:bg-science-100 text-navy-900 text-xs sm:text-sm font-bold transition-colors">
+              <i data-lucide="eye" class="w-4 h-4 text-science-600"></i>
+              দেখুন
+            </a>
+            <a href="${downloadUrl}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-science-600 hover:bg-navy-900 text-white text-xs sm:text-sm font-bold transition-colors">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              ডাউনলোড PDF
+            </a>
+          `;
+        }
 
-  document.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderNotes(btn.dataset.filter);
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between gap-5 hover:shadow-soft transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 flex-wrap mb-3">
+                <span class="px-3 py-1 rounded-full ${driveId ? 'bg-teal-100 text-teal-800' : 'bg-science-100 text-science-700'} text-xs font-bold">
+                  ${item.subjectLabel}
+                </span>
+                <span class="text-xs font-display font-bold text-slate-400">${item.batch}</span>
+              </div>
+              <h3 class="text-lg font-bold text-navy-900 leading-snug">${item.title}</h3>
+              <p class="text-sm text-slate-600 mt-1.5">${item.desc}</p>
+            </div>
+            <div class="flex items-center gap-2.5 flex-wrap pt-2 border-t border-slate-100">
+              ${actionsHtml}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function renderFolders() {
+      const container = document.getElementById('folderLinks');
+      if (!container) return;
+
+      container.innerHTML = DRIVE_FOLDERS.map(folder => {
+        const url = (folder.url || '').trim();
+        if (url) {
+          return `
+            <a href="${url}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-science-50 hover:bg-navy-900 hover:text-white text-navy-900 border border-slate-200 text-xs sm:text-sm font-bold transition-colors">
+              <i data-lucide="folder" class="w-3.5 h-3.5"></i>
+              ${folder.label}
+            </a>
+          `;
+        }
+        return `
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 text-slate-500 border border-slate-200 text-xs sm:text-sm font-semibold">
+            <i data-lucide="folder" class="w-3.5 h-3.5"></i>
+            ${folder.label} (শীঘ্রই)
+          </span>
+        `;
+      }).join('');
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Dynamic year
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Init Icons
+      if (window.lucide) window.lucide.createIcons();
+
+      // Initial renders
+      renderNotes();
+      renderFolders();
+      // Mobile drawer toggle
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const menuOpenIcon = document.getElementById('menuOpenIcon');
+      const menuCloseIcon = document.getElementById('menuCloseIcon');
+
+      function closeDrawer() {
+        if (!mobileDrawer) return;
+        mobileDrawer.classList.add('hidden');
+        if (mobileBtn) mobileBtn.setAttribute('aria-expanded', 'false');
+        if (menuOpenIcon) menuOpenIcon.classList.remove('hidden');
+        if (menuCloseIcon) menuCloseIcon.classList.add('hidden');
+      }
+
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileDrawer.classList.contains('hidden');
+          mobileDrawer.classList.toggle('hidden', !isHidden);
+          mobileBtn.setAttribute('aria-expanded', String(isHidden));
+          if (menuOpenIcon) menuOpenIcon.classList.toggle('hidden', isHidden);
+          if (menuCloseIcon) menuCloseIcon.classList.toggle('hidden', !isHidden);
+        });
+
+        mobileDrawer.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', closeDrawer);
+        });
+      }
+
+      // Subject cards click -> jump to filtered notes
+      document.querySelectorAll('.subject-card').forEach(card => {
+        card.addEventListener('click', () => {
+          setNotesFilter(card.dataset.subject);
+          const notesSection = document.getElementById('notes');
+          if (notesSection) notesSection.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Batch CTA pre-selection
+      document.querySelectorAll('.batch-cta-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const batchSelect = document.getElementById('studentBatch');
+          if (batchSelect && btn.dataset.selectBatch) {
+            batchSelect.value = btn.dataset.selectBatch;
+          }
+          const admissionSec = document.getElementById('admission');
+          if (admissionSec) admissionSec.scrollIntoView({ behavior: 'smooth' });
+          showToast(`${btn.dataset.selectBatch} নির্বাচন করা হয়েছে`);
+        });
+      });
+
+      // Notes filter tabs & search
+      document.querySelectorAll('.note-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => setNotesFilter(btn.dataset.filter));
+      });
+
+      const searchInput = document.getElementById('notesSearchInput');
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          currentSearch = e.target.value;
+          renderNotes();
+        });
+      }
+
+      // FAQ accordion
+      document.querySelectorAll('.faq-trigger').forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          const wasOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
+          if (!wasOpen) item.classList.add('open');
+        });
+      });
+// Admission inquiry form
+      const form = document.getElementById('admissionForm');
+      const formError = document.getElementById('formError');
+      const successBox = document.getElementById('admissionSuccess');
+      const generatedMsg = document.getElementById('generatedMessage');
+      const whatsappLink = document.getElementById('whatsappSendLink');
+      const copyBtn = document.getElementById('copyMsgBtn');
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('studentName').value.trim();
+          const phone = document.getElementById('studentPhone').value.trim();
+          const college = document.getElementById('studentCollege').value.trim() || 'উল্লেখ করা হয়নি';
+          const batch = document.getElementById('studentBatch').value;
+          const subjects = Array.from(form.querySelectorAll('input[name="subjects"]:checked')).map(el => el.value);
+
+          if (!name || !phone) {
+            formError.textContent = 'অনুগ্রহ করে শিক্ষার্থীর নাম এবং মোবাইল নম্বর সঠিকভাবে লিখুন।';
+            formError.classList.remove('hidden');
+            successBox.classList.add('hidden');
+            return;
+          }
+
+          if (subjects.length === 0) {
+            formError.textContent = 'অনুগ্রহ করে অন্তত একটি বিষয় নির্বাচন করুন।';
+            formError.classList.remove('hidden');
+            successBox.classList.add('hidden');
+            return;
+          }
+
+          formError.classList.add('hidden');
+
+          const messageText = [
+            'আসসালামু আলাইকুম/নমস্কার, উদ্ভাবন সাইন্স একাডেমিতে ভর্তি হতে আগ্রহী।',
+            `শিক্ষার্থীর নাম: ${name}`,
+            `মোবাইল নম্বর: ${phone}`,
+            `কলেজ: ${college}`,
+            `ব্যাচ: ${batch}`,
+            `আগ্রহী বিষয়: ${subjects.join(', ')}`
+          ].join('\n');
+
+          generatedMsg.textContent = messageText;
+          whatsappLink.href = `https://wa.me/8801881301199?text=${encodeURIComponent(messageText)}`;
+          successBox.classList.remove('hidden');
+          showToast('ভর্তি আবেদন মেসেজ তৈরি হয়েছে!');
+        });
+      }
+
+      if (copyBtn && generatedMsg) {
+        copyBtn.addEventListener('click', () => {
+          const text = generatedMsg.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text)
+              .then(() => showToast('মেসেজ কপি করা হয়েছে!'))
+              .catch(() => fallbackCopy(text));
+          } else {
+            fallbackCopy(text);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('মেসেজ কপি করা হয়েছে!');
+        } catch (err) {
+          showToast('কপি করা যায়নি, অনুগ্রহ করে ম্যানুয়ালি কপি করুন।');
+        }
+        document.body.removeChild(ta);
+      }
+     // Active nav highlight on scroll + Scroll-to-top button
+      const scrollTopBtn = document.getElementById('scrollTopBtn');
+      const sections = document.querySelectorAll('main section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      window.addEventListener('scroll', () => {
+        if (scrollTopBtn) {
+          const show = window.scrollY > 360;
+          scrollTopBtn.classList.toggle('opacity-0', !show);
+          scrollTopBtn.classList.toggle('pointer-events-none', !show);
+        }
+
+        let currentId = 'home';
+        sections.forEach(sec => {
+          const top = sec.offsetTop - 130;
+          if (window.scrollY >= top) currentId = sec.id;
+        });
+
+        navLinks.forEach(link => {
+          const hrefId = link.getAttribute('href').replace('#', '');
+          link.classList.toggle('active', hrefId === currentId);
+        });
+      }, { passive: true });
+
+      if (scrollTopBtn) {
+        scrollTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
     });
-  });
-
-  renderNotes();
-  renderFolders();
-</script>
-
+  </script>
 </body>
 </html>
